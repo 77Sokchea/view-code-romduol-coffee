@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoginInMywebsite</title>
+</head>
+<link rel="stylesheet" href="../css/romduolcoffe.css">
+<body id="foms">
+<div class="navbar">
+        <img src="../Image/Logo & Photo/CoffeeRomduol.jpg" id="logo" alt="Coffee Romduol">
+        <h1 id="text1">Romduol Coffee</h1>
+        <button onclick="menu.hidden^=1">≡</button>
+        <ul id="menu" hidden>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shoperomduolcodffe.html">Shop</a></li>
+            <li><a href="aboutromduolcoffee.html">About</a></li>
+            <li><a href="cotactromduolcoffee.html">Contact</a></li>
+            <li><a href="specialmenu.html">special&Menu</a></li>
+            <li><a href="loginromduolcoffee.html">Login</a></li>
+        </ul>
+    </div>
+    <form action="loginromduolcoffee.html" >
+      <fieldset>
+        <legend>information</legend>
+        <Label for="First_Name">First Name</Label><br>
+        <input type="text" id="First_Name" placeholder="Enter your First Name:"><br>
+        <label for="Last_Name">Last Name</label><br>
+        <input type="text" id="Last_Name" placeholder="Enter Your Last Name:"><br>
+        <label for="Full_Name">Full Name</label><br>
+        <input type="text" id="Full_Name" placeholder="Enter Your Full Name:"><br>
+        <label for="Gender"> Select Your Gender</label><br>
+        <select name="Gender" id="Gender">
+          <option value="Choice">Gender</option>
+          <option value="Female">Female</option>
+          <option value="Male">Male</option>
+        </select><br>
+        <label for="Date_Of_Birth">Date of Birth </label><br>
+        <input type="datetime-local" id="Date_Of_Birth" placeholder="Enter Your DOB"><br>
+        <label for="Email">Email</label><br>
+        <input type="email" id="Email"  placeholder=" Enter Your Email:">
+        <input type="button" id="register" value="Register">
+      </fieldset>
+    </form>
+</body>
+</html>
